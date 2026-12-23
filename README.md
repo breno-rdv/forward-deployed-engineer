@@ -33,3 +33,6 @@ An FDE is a professional who works closely to clients to adapt and implement AI 
 3. **Forward-deployed implementation** — Work directly with a client to customize, deploy, and launch the solution in their environment.
 4. **Business problem-solving** — Understand real-world workflows and shape the technology around the problem being solved.
 5. **Customer partnership and engagement** — Collaborate with clients and end users throughout delivery, gathering feedback and refining the solution.
+
+## Supporting Material
+[Roadmap.sh | Forward Deployed Engineer](https://roadmap.sh/forward-deployed-engineer)
