@@ -4,6 +4,8 @@ End-to-end Forward Deployed Engineer hub: roadmap, core concepts, technologies, 
 ## What is a Forward Deployed Engineer?
 An FDE is a professional who works closely to clients to adapt and implement AI solutions that solve business problems.
 
+> For me, an FDE is nothing more than a Solutions Architect Specialist, driven by and backed by AI.
+
 ## Four pillars for an FDE according to Palantir's organization
 ### Cycle of action
 1. Data and business discovery
@@ -36,3 +38,6 @@ An FDE is a professional who works closely to clients to adapt and implement AI 
 
 ## Supporting Material
 [Roadmap.sh | Forward Deployed Engineer](https://roadmap.sh/forward-deployed-engineer)
+
+## References
+[Artificial AI Analysis](https://artificialanalysis.ai/)
