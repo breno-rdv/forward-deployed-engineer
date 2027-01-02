@@ -2,7 +2,7 @@
 End-to-end Forward Deployed Engineer hub: roadmap, core concepts, technologies, cloud resources, hands-on PoCs.
 
 ## What is a Forward Deployed Engineer?
-An FDE is a professional who works closely to clients to adapt and implement AI solutions that solve business problems.
+An FDE is a professional who works closely to clients to adapt and implement AI solutions that solve business problems. This model was invented by Palantir in the early 2010s out of necessity, when their intelligence agency customers could not openly share what they needed.
 
 > For me, an FDE is nothing more than a Solutions Architect Specialist, driven by and backed by AI.
 
